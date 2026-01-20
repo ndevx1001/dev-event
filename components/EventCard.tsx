@@ -11,7 +11,7 @@ export function EventCard({
   time 
 }: Ievent) {
   return (
-  <Link href={`/events/${slug}`} id="event-card">
+  <Link href={`/events/${slug}`} id="event-card" className="hover:scale-[1.05] transition-transform duration-100 ">
     <Image src={image} alt={title} width={410} height={300} className="poster"/>
 
     <div className="flex flex-row gap-2">
